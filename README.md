@@ -15,6 +15,12 @@ A static, deployment-ready redesign of two existing Cultre Boat pages: **Design*
 
 Open index.html directly in a browser. The Design and PR & influence links move between the two page redesigns.
 
+## Live links
+
+- Design page: https://cultre-boat-redesign-chi.vercel.app/
+- PR & influence page: https://cultre-boat-redesign-chi.vercel.app/pr
+- Source repository: https://github.com/ThePranav7/cultre-boat-redesign
+
 ## Deploy
 
 The project is static. Vercel publishes the Design page at the project root and the PR page at the distinct clean URL ending in /pr.
@@ -37,5 +43,5 @@ The project is static. Vercel publishes the Design page at the project root and 
 2. In the repository settings, choose Pages and deploy from the main branch and root folder.
 3. Wait for GitHub Pages to publish the site and copy the generated link.
 
-The source package is published in the assignment GitHub repository. The website still needs a Vercel, Netlify, or GitHub Pages deployment through the owner’s hosting account.
+The GitHub repository is connected to Vercel. Production deployments are published from the main branch.
 
